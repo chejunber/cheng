@@ -1,169 +1,337 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-CN">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Why Stephen Curry is Better than Other NBA Stars</title>
-    <link rel="stylesheet" href="styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Oswald:wght@500&display=swap" rel="stylesheet">
+    <title>斯蒂芬·库里 - NBA超级巨星</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+        }
+
+        header {
+            background: linear-gradient(90deg, #1d428a 0%, #fdb927 100%);
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .profile-section {
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+            margin-bottom: 3rem;
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+        }
+
+        .profile-image {
+            flex: 1;
+            text-align: center;
+        }
+
+        .profile-image img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+        }
+
+        .profile-info {
+            flex: 2;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        h2 {
+            color: #1d428a;
+            margin: 1.5rem 0 1rem 0;
+            padding-bottom: 0.5rem;
+            border-bottom: 3px solid #fdb927;
+        }
+
+        .highlights {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+            margin-bottom: 2rem;
+        }
+
+        .highlight-item {
+            margin: 1rem 0;
+            padding: 1rem;
+            background: #f8f9fa;
+            border-left: 4px solid #fdb927;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+
+        .gallery-item {
+            text-align: center;
+            background: white;
+            padding: 1rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 1rem;
+        }
+
+        .career-milestones {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin: 1rem 0;
+        }
+
+        .milestone {
+            flex: 1;
+            min-width: 200px;
+            background: #1d428a;
+            color: white;
+            padding: 1.5rem;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin: 2rem 0;
+        }
+
+        .stat-card {
+            background: linear-gradient(135deg, #1d428a 0%, #3a6ea5 100%);
+            color: white;
+            padding: 1.5rem;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: #fdb927;
+        }
+
+        footer {
+            background: #1d428a;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+        }
+
+        @media (max-width: 768px) {
+            .profile-section {
+                flex-direction: column;
+            }
+            
+            .gallery {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
 </head>
 <body>
     <header>
-        <nav>
-            <div class="logo">
-                <h2>CURRY FANS</h2>
-            </div>
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#comparisons">Comparisons</a></li>
-                <li><a href="#stats">Stats</a></li>
-                <li><a href="#gallery">Gallery</a></li>
-            </ul>
-            <div class="hamburger">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
-        </nav>
+        <div class="container">
+            <h1>斯蒂芬·库里</h1>
+            <p>改变篮球历史的超级射手</p>
+        </div>
     </header>
 
-    <main>
-        <section id="home" class="hero">
-            <div class="hero-content">
-                <h1>STEPHEN CURRY</h1>
-                <p>The greatest shooter in NBA history</p>
-                <a href="#skills" class="cta-button">Explore Why</a>
+    <div class="container">
+        <!-- 个人简介区域：替换为库里比赛中持球的经典瞬间 -->
+        <section class="profile-section">
+            <div class="profile-image">
+                <img src="https://picsum.photos/id/1058/600/800" alt="斯蒂芬·库里比赛中持球突破">
             </div>
-            <div class="hero-image">
-                <img src="https://via.placeholder.com/600x400/1a1a1a/FFD700?text=CURRY+IMAGE" alt="Stephen Curry">
+            <div class="profile-info">
+                <h1>斯蒂芬·库里 (Stephen Curry)</h1>
+                <p>斯蒂芬·库里，1988年3月14日出生于美国俄亥俄州阿克伦，美国职业篮球运动员，司职控球后卫，效力于NBA金州勇士队。库里被认为是NBA历史上最伟大的射手之一，也是现代篮球革命的引领者。</p>
+                <p>库里以其超凡的三分球能力、控球技巧和篮球智商而闻名，他不仅改变了比赛的打法，还影响了全球无数年轻球员。</p>
             </div>
         </section>
 
-        <section id="skills" class="skills-section">
-            <div class="container">
-                <h2>What Makes Curry Special</h2>
-                <div class="skills-grid">
-                    <div class="skill-card">
-                        <h3>Revolutionary Shooting</h3>
-                        <p>Curry changed the game with his unprecedented range and accuracy from beyond the arc.</p>
-                    </div>
-                    <div class="skill-card">
-                        <h3>Ball Handling</h3>
-                        <p>His exceptional ball-handling skills allow him to create shots from anywhere on the court.</p>
-                    </div>
-                    <div class="skill-card">
-                        <h3>Game Impact</h3>
-                        <p>He revolutionized offensive strategies and forced the entire league to adapt.</p>
-                    </div>
-                    <div class="skill-card">
-                        <h3>Leadership</h3>
-                        <p>Three-time NBA champion who elevated his teammates' performance.</p>
-                    </div>
+        <section class="highlights">
+            <h2>为什么库里是NBA最受欢迎的球星之一？</h2>
+            
+            <div class="highlight-item">
+                <h3>革命性的三分球能力</h3>
+                <p>库里将三分球提升到了一个全新的水平，他创造了无数三分球纪录，包括单赛季402个三分球的NBA历史纪录。他的投篮范围广、出手速度快，彻底改变了篮球比赛的战术体系。</p>
+            </div>
+            
+            <div class="highlight-item">
+                <h3>谦逊的品格和人格魅力</h3>
+                <p>库里以谦逊、努力和积极的态度著称。他没有超级巨星的傲慢，总是面带微笑，与球迷互动友好，这种人格魅力让他在全球范围内拥有大量粉丝。</p>
+            </div>
+            
+            <div class="highlight-item">
+                <h3>带领勇士队的成功</h3>
+                <p>库里带领金州勇士队获得了4次NBA总冠军（2015、2017、2018、2022），并在2015和2022年获得总决赛MVP。他的成功和团队精神使他成为球迷心中的偶像。</p>
+            </div>
+            
+            <div class="highlight-item">
+                <h3>对年轻一代的影响</h3>
+                <p>库里激励了全世界无数青少年投身篮球运动。他的表现让年轻球员相信，即使身材不高大，只要有天赋和努力，也能在篮球最高舞台上取得成功。</p>
+            </div>
+        </section>
+
+        <section class="highlights">
+            <h2>库里的主要优点</h2>
+            
+            <div class="highlight-item">
+                <h3>无与伦比的投篮技巧</h3>
+                <p>库里的投篮动作标准、稳定，能够在各种困难情况下保持高命中率。他的射程覆盖整个半场，是真正的"四分球"球员。</p>
+            </div>
+            
+            <div class="highlight-item">
+                <h3>出色的球场视野</h3>
+                <p>作为控球后卫，库里拥有顶级的传球视野和篮球智商，能够为队友创造机会，是球队的进攻组织者。</p>
+            </div>
+            
+            <div class="highlight-item">
+                <h3>坚韧的意志力</h3>
+                <p>库里在比赛中展现出顽强的拼搏精神，即使在球队落后的情况下也不放弃，经常有关键球表现。</p>
+            </div>
+            
+            <div class="highlight-item">
+                <h3>适应性和创新能力</h3>
+                <p>库里不断进化自己的技术，适应对手的防守策略，并不断创新进攻方式，保持在联盟中的领先地位。</p>
+            </div>
+        </section>
+
+        <section class="highlights">
+            <h2>职业生涯里程碑</h2>
+            
+            <div class="career-milestones">
+                <div class="milestone">
+                    <h3>2009年</h3>
+                    <p>NBA选秀第7顺位被金州勇士选中</p>
+                </div>
+                <div class="milestone">
+                    <h3>2015年</h3>
+                    <p>首次获得NBA总冠军并成为常规赛MVP</p>
+                </div>
+                <div class="milestone">
+                    <h3>2016年</h3>
+                    <p>成为NBA历史上首位全票当选的常规赛MVP</p>
+                </div>
+                <div class="milestone">
+                    <h3>2022年</h3>
+                    <p>第四次获得NBA总冠军，获得总决赛MVP</p>
+                </div>
+            </div>
+            
+            <h3>生涯主要荣誉</h3>
+            <div class="stats">
+                <div class="stat-card">
+                    <div class="stat-number">4</div>
+                    <div>NBA总冠军</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">2</div>
+                    <div>常规赛MVP</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">2</div>
+                    <div>总决赛MVP</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">8</div>
+                    <div>全明星</div>
                 </div>
             </div>
         </section>
 
-        <section id="comparisons" class="comparisons-section">
-            <div class="container">
-                <h2>Curry vs. Other NBA Stars</h2>
-                <div class="comparison-grid">
-                    <div class="comparison-card">
-                        <h3>Curry vs. LeBron</h3>
-                        <p>While LeBron excels in versatility and longevity, Curry revolutionized offensive basketball with his shooting.</p>
-                    </div>
-                    <div class="comparison-card">
-                        <h3>Curry vs. Jordan</h3>
-                        <p>Though Jordan's defense and clutch play are legendary, Curry's shooting range is unmatched in NBA history.</p>
-                    </div>
-                    <div class="comparison-card">
-                        <h3>Curry vs. Kobe</h3>
-                        <p>Kobe was a master of the mid-range game, but Curry's 3-point shooting changed basketball forever.</p>
-                    </div>
-                    <div class="comparison-card">
-                        <h3>Curry vs. Magic</h3>
-                        <p>Magic was a phenomenal passer and leader, but Curry's shooting ability is more revolutionary in the modern game.</p>
-                    </div>
+        <!-- 经典时刻图集：替换为库里三分投篮、冠军庆祝、队友互动的专属场景 -->
+        <section class="highlights">
+            <h2>经典时刻图集</h2>
+            <div class="gallery">
+                <div class="gallery-item">
+                    <img src="https://picsum.photos/id/1060/600/400" alt="斯蒂芬·库里标志性三分投篮动作">
+                    <h4>标志性三分投篮</h4>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://picsum.photos/id/1062/600/400" alt="斯蒂芬·库里夺冠后庆祝">
+                    <h4>总冠军庆祝时刻</h4>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://picsum.photos/id/1066/600/400" alt="斯蒂芬·库里与勇士队友交流战术">
+                    <h4>与队友战术交流</h4>
                 </div>
             </div>
         </section>
 
-        <section id="stats" class="stats-section">
-            <div class="container">
-                <h2>Curry's Historic Stats</h2>
-                <div class="stats-grid">
-                    <div class="stat-item">
-                        <div class="stat-number">2,977</div>
-                        <div class="stat-label">Career 3-Pointers Made (NBA Record)</div>
-                    </div>
-                    <div class="stat-item">
-                        <div class="stat-number">40.8%</div>
-                        <div class="stat-label">Career 3-Point Percentage</div>
-                    </div>
-                    <div class="stat-item">
-                        <div class="stat-number">31.4</div>
-                        <div class="stat-label">Points Per Game (2015-16 Season)</div>
-                    </div>
-                    <div class="stat-item">
-                        <div class="stat-number">47.5%</div>
-                        <div class="stat-label">Peak 3-Point Percentage</div>
-                    </div>
+        <section class="highlights">
+            <h2>统计成就</h2>
+            <div class="stats">
+                <div class="stat-card">
+                    <div class="stat-number">3,200+</div>
+                    <div>职业生涯三分球命中数</div>
                 </div>
-                <div class="chart-placeholder">
-                    <h3>3-Pointers Made Comparison</h3>
-                    <p>Curry vs. NBA Historical Leaders</p>
-                    <div class="chart-bar">
-                        <div class="bar" style="width: 100%;">Curry: 2,977</div>
-                        <div class="bar" style="width: 67%;">Thompson: 2,481</div>
-                        <div class="bar" style="width: 65%;">Harden: 2,574</div>
-                        <div class="bar" style="width: 55%;">Miller: 2,560</div>
-                        <div class="bar" style="width: 45%;">Iverson: 2,143</div>
-                    </div>
+                <div class="stat-card">
+                    <div class="stat-number">402</div>
+                    <div>单赛季三分球命中纪录</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">96</div>
+                    <div>单赛季投中9个以上三分球的比赛</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">30.1</div>
+                    <div>生涯场均得分</div>
                 </div>
             </div>
         </section>
 
-        <section id="gallery" class="gallery-section">
-            <div class="container">
-                <h2>Curry's Greatest Moments</h2>
-                <div class="gallery-grid">
-                    <div class="gallery-item">
-                        <img src="https://via.placeholder.com/300x200/1a1a1a/FFD700?text=UNDER+PRESSURE" alt="Curry under pressure">
-                        <p>Under-pressure shot vs Thunder</p>
-                    </div>
-                    <div class="gallery-item">
-                        <img src="https://via.placeholder.com/300x200/1a1a1a/FFD700?text=HALF+COURT" alt="Half court shot">
-                        <p>Half-court buzzer beater vs Thunder</p>
-                    </div>
-                    <div class="gallery-item">
-                        <img src="https://via.placeholder.com/300x200/1a1a1a/FFD700?text=GOAT+CELEBRATION" alt="GOAT celebration">
-                        <p>GOAT celebration after championship</p>
-                    </div>
-                    <div class="gallery-item">
-                        <img src="https://via.placeholder.com/300x200/1a1a1a/FFD700?text=TRAINING" alt="Curry training">
-                        <p>Intense training routine</p>
-                    </div>
-                </div>
-            </div>
+        <section class="highlights">
+            <h2>对篮球运动的影响</h2>
+            <p>库里不仅是一名伟大的球员，更是篮球运动的变革者。他推动了现代篮球向小球阵容和三分球战术的转变，影响了整个联盟的打法。他的成功让更多的球队重视三分球训练，也激励了全世界的球员练习远距离投篮。</p>
+            <p>库里的影响力超越了篮球本身，他成为了体育精神、坚持和卓越的象征，无论是在场上还是场下，他都展现了完美的职业素养和人格魅力。</p>
         </section>
-
-        <section class="quote-section">
-            <div class="container">
-                <blockquote>
-                    "I think what he's done for the game of basketball, the way he's changed the game, I think that's what separates him and puts him in a class of his own."
-                    <cite>- LeBron James</cite>
-                </blockquote>
-            </div>
-        </section>
-    </main>
+    </div>
 
     <footer>
         <div class="container">
-            <p>This website is a tribute to Stephen Curry's impact on basketball</p>
-            <p>© 2025 Curry Champions</p>
+            <p>斯蒂芬·库里 - 定义现代篮球的传奇射手</p>
+            <p>此网页仅为展示用途，图片来源于免费素材库</p>
         </div>
     </footer>
-
-    <script src="script.js"></script>
 </body>
 </html>
